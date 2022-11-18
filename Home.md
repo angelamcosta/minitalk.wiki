@@ -9,4 +9,4 @@ A signal is a limited form of comunication betwen procecess used in UNIX && POSI
 
 ## Glossary
 
-* [Signal_(IPC)](https://en.wikipedia.org/wiki/Signal_(IPC))
+* [Signal (IPC)](https://en.wikipedia.org/wiki/Signal_(IPC))
