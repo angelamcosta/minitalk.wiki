@@ -1,7 +1,3 @@
-## Project objectives
-
-The aim of the project is to send a signal from one process to another, that signal being a string. The minitalk project focus on teaching us about a few core concepts of the UNIX signals and how to handle them properly. It also makes us look at our makefile and at out compiling process in a different light (if you, like me, have only made the Libft, Printf, Get Next Line and Born2BeRoot projects).
-
 ### The `sigaction` struct
 
 The server has the following main function:
