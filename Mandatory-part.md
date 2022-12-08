@@ -7,7 +7,7 @@
 * You must create a communication program in the form of a client and a server.
 * You can have one global variable per program (one for the client and one for the server), but you will have to justify their use.
 
-For that, we will create the server.c and the client.c files. 
+## The server
 
 ### The `sigaction` struct
 
