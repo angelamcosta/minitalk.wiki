@@ -14,6 +14,14 @@ We will then create two c files, server.c and client.c, a header file and our Ma
 
 ## The server
 
+* The server must be started first. After its launch, it has to print its PID.
+* The server has to display the string pretty quickly. Quickly means that if you think it takes too long, then it is probably too long.
+* Your server should be able to receive strings from several clients in a row without needing to restart.
+* The communication between your client and your server has to be done only using UNIX signals.
+* You can only use these two signals: SIGUSR1 and SIGUSR2.
+
+:bangbang: _**NOTE:**_ 1 second for displaying 100 characters is way too much!
+
 ### The `sigaction` struct
 
 The server has the following main function:
@@ -36,6 +44,6 @@ int	main(void)
 }
 ```
 
-First, we create a instance of the `sigaction` struct called `sigact`. Then, we point the `sa_handler` variable of our struct to our handler function named `sig_handle` (the `sa_handler` will be the custom function that we will execute to handle our signals). Finally, we set the `sa_flags` variable to `SA_RESTART`, ie, restart functions if interrupted by handler and we call the `sigaction` function to our signals `SIGUSR1` && `SIGUSR2`.
+Keeping in mind the instructions and limitations stated in the project subject, we start our server code by creating an instance of the `sigaction` struct called `sigact`. Then, we point the `sa_handler` variable of our struct to our handler function named `sig_handle` (the `sa_handler` will be the custom function that we will execute to handle our signals). Finally, we set the `sa_flags` variable to `SA_RESTART`, ie, restart functions if interrupted by handler and we call the `sigaction` function to our signals `SIGUSR1` && `SIGUSR2` (the only signals we are allowed to use).
 
 ### 
