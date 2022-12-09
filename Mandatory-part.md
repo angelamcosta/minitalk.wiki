@@ -7,6 +7,11 @@
 * You must create a communication program in the form of a client and a server.
 * You can have one global variable per program (one for the client and one for the server), but you will have to justify their use.
 
+We will then create two c files, server.c and client.c, a header file and our Makefile. Since the subject states that ours executables must be named     `client` and `server`, in our `make all` rule, we will compile our files using `cc -o <name of executable> <name of c file>`:
+
+- `cc -o client client.c` will compile the client file and create an executable named `client`.
+- `cc -o server server.c` will compile the server file and create an executable named `server`.
+
 ## The server
 
 ### The `sigaction` struct
