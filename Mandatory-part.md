@@ -22,7 +22,11 @@ int	main(void)
 
 Keeping in mind the instructions and limitations stated in the project subject, we start our server code by creating an instance of the `sigaction` struct called `sigact`. Then, we point the `sa_handler` variable of our struct to our handler function named `sig_handle` (the `sa_handler` will be the custom function that we will execute to handle our signals). Finally, we set the `sa_flags` variable to `SA_RESTART`, ie, restart functions if interrupted by handler and we call the `sigaction` function to our signals `SIGUSR1` && `SIGUSR2` (the only signals we are allowed to use).
 
-### Sending signals 
+### Solving using array
+
+Initially i've solved the challenge proposed by the subject using arrays. But, in my final version, i've decided to learn and use bitwise operators to solve the problem. I however have decided to leave both versions in the wiki. The following version uses arrays and a global variable. 
+
+## Sending signals 
 
 ```c
 void	ft_send_signal(int pid, char c)
@@ -54,7 +58,7 @@ void	ft_send_signal(int pid, char c)
 
 In our client, we will reiceve as arguments the server PID and the string to be sent to the server. Since the subject states that we can only use two signals, the `SIGUSR1` and the `SIGUSR2` signals, the solution chosen is to iterate the string, catching every char and sending them to the server as binary. To do so, we convert them to binary and after we send zeros and ones to the server by signaling `SIGUSR1` or `SIGUSR2`.
 
-### Handling signals
+## Handling signals
 
 ```c
 static unsigned int	g_i;
