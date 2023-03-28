@@ -1,4 +1,4 @@
-### Catching signals
+## Catching signals
 
 The server has the following main function:
 
